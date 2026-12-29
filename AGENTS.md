@@ -16,8 +16,8 @@ Python 3.13:
 uv sync --locked --all-extras  # install
 uvx ruff@0.17.1 format .  # format the code
 uvx ruff@0.17.1 check .  # lint
-python -m pytest -q --cov
-python scripts/run_marketplace.py --dry-run --json > /dev/null
+uv run --no-sync python -m pytest -q --cov  # test, with coverage
+uv run --no-sync python scripts/run_marketplace.py --dry-run --json > /dev/null  # offline dry run
 ```
 
 The file layout, script names and formatters follow the shared
