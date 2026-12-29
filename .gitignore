@@ -7,3 +7,12 @@ __pycache__/
 *.log
 .venv/
 node_modules/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# coverage data
+.coverage
+.coverage.*
